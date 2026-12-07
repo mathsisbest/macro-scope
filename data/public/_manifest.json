@@ -4,38 +4,53 @@
       "rows": 9
     },
     "fct_asset_daily": {
-      "rows": 54242
+      "rows": 54259
     },
     "fct_macro_indicator": {
-      "rows": 93399
+      "rows": 93405
     },
     "fct_market_macro": {
-      "rows": 8520
+      "rows": 8522
+    },
+    "fct_performance_attribution": {
+      "rows": 10
     },
     "fct_portfolio_attribution": {
-      "rows": 0
+      "rows": 10
     },
     "fct_portfolio_btc_effect": {
-      "rows": 0
+      "rows": 3
     },
     "fct_portfolio_ml_gate": {
       "rows": 0
     },
     "fct_portfolio_regime_performance": {
-      "rows": 0
+      "rows": 27
     },
     "fct_portfolio_returns": {
-      "rows": 0
+      "rows": 33333
     },
     "fct_portfolio_strategy_pairs": {
-      "rows": 0
+      "rows": 9
     },
     "fct_portfolio_strategy_stats": {
-      "rows": 0
+      "rows": 9
     },
     "fct_recession_risk": {
-      "rows": 12622
+      "rows": 12623
+    },
+    "fct_regime": {
+      "rows": 54241
+    },
+    "market_brief": {
+      "rows": 1
+    },
+    "ml_forecast": {
+      "rows": 17
+    },
+    "model_metrics": {
+      "rows": 313
     }
   },
-  "generated_at": "2026-12-04T14:21:58.550768+00:00"
+  "generated_at": "2026-12-07T14:43:53.997948+00:00"
 }
