@@ -4,13 +4,13 @@
       "rows": 9
     },
     "fct_asset_daily": {
-      "rows": 54374
+      "rows": 54383
     },
     "fct_macro_indicator": {
-      "rows": 93513
+      "rows": 93516
     },
     "fct_market_macro": {
-      "rows": 8534
+      "rows": 8535
     },
     "fct_portfolio_attribution": {
       "rows": 0
@@ -37,5 +37,5 @@
       "rows": 12636
     }
   },
-  "generated_at": "2026-12-24T13:17:52.274530+00:00"
+  "generated_at": "2026-12-25T13:07:21.336262+00:00"
 }
